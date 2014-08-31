@@ -1,0 +1,1 @@
+# Learn how to configure the static mission file
