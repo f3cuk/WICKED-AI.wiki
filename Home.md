@@ -1,9 +1,11 @@
 # WICKED-AI wiki
 
-## Howto's
+## Missions
 * Learn how to create your own missions
 * Learn how to add other missions
 * Learn how to configure the static mission file
+
+## Missions in depth
 * Learn how the dynamic crate works
 * Learn how spawning AI works
 * Learn how to paradrop AI
