@@ -1,1 +1,1 @@
-# How to configure a static mission
+# About
