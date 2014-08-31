@@ -1,0 +1,10 @@
+# WICKED-AI wiki
+
+## Howto's
+* Learn how to configure the static mission file
+* Learn how the dynamic crate works
+* Learn how spawning AI works
+* Learn how to paradrop AI
+* Learn how spawning mounted guns work
+* Learn how spawning vehicle patrols work
+* Learn how spawning helicopter patrols work
