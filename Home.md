@@ -2,6 +2,7 @@
 
 ## Howto's
 * Learn how to create your own missions
+* Learn how to add other missions
 * Learn how to configure the static mission file
 * Learn how the dynamic crate works
 * Learn how spawning AI works
