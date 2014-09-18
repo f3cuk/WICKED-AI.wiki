@@ -8,7 +8,7 @@ In these short tutorials we'll be explaining how Wicked AI works.
 * Learn how to configure the static mission file
 
 ### Missions in depth
-* Learn how the dynamic crate works
+* [Learn how the dynamic crate works](https://github.com/f3cuk/WICKED-AI/wiki/The-dynamic-crate)
 * Learn how spawning AI works
 * Learn how to paradrop AI
 * Learn how spawning mounted guns work
