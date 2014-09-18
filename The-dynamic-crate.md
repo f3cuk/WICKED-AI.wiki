@@ -11,11 +11,13 @@
 [_crate,16,[8,crate_tools_sniper],[3,crate_items_high_value],[4,crate_backpacks_large]] call dynamic_crate;
 ```
 
-### Parameter 0 : OBJECT
+## Parameters explained
+
+### 0 : OBJECT
 
 Should always be an object that has enough cargo space. (E.g. a Crate or Ural)
 
-### Paramater 1 : NUMBER OR NUMBER + WEAPON ARRAY
+### 1 : NUMBER OR NUMBER + WEAPON ARRAY
 
 Should either be a number or a number + weapon array which should consist of subarrays including weapon class and ammo class e.g.
 ```C++
@@ -26,7 +28,7 @@ Should either be a number or a number + weapon array which should consist of sub
 [20,ai_wep_sniper] // EXAMPLE 3: adds 10-20 randomly chosen weapons from the pre-defined ai_wep_sniper array
 ```
 
-### Paramater 2 : NUMBER OR NUMBER + TOOL ARRAY
+### 2 : NUMBER OR NUMBER + TOOL ARRAY
 
 Should always be a number or a number + tool array e.g.
 ```C++
@@ -37,7 +39,7 @@ Should always be a number or a number + tool array e.g.
 [6,crate_tools_buildables] // EXAMPLE 3: adds 3-6 randomly picked tools from the pre-defined crate_tools_buildables array
 ```
 
-### Paramater 3 : NUMBER OR NUMBER + ITEM ARRAY
+### 3 : NUMBER OR NUMBER + ITEM ARRAY
 Should always be a number or a number + item array e.g.
 ```C++
 25 // EXAMPLE 1: adds 13-25 randomly chosen items from crate_items
@@ -47,7 +49,7 @@ Should always be a number or a number + item array e.g.
 [50,crate_items_buildables] // EXAMPLE 3: adds 25-50 randomly picked items from the pre-defined crate_items_buildables array
 ```
 
-### Paramater 4 : NUMBER OR NUMBER + BACKPACK ARRAY
+### 4: NUMBER OR NUMBER + BACKPACK ARRAY
 Should always be a number or a number + backpack array e.g.
 ```C++
 4 // EXAMPLE 1: adds 2-4 randomly chosen backpacks from crate_backpacks_all
