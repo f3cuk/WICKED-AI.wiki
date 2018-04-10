@@ -6,9 +6,10 @@
 // 1: Max number of guns OR [MAX number of guns,gun_array]
 // 2: Max number of tools OR [MAX number of tools,tool_array]
 // 3: Max number of items OR [MAX number of items,item_array]
-// 4: Max number of backpacks OR [MAX number of backpacks,backpack_array]
+// 4: Max number of pistols OR [MAX number of pistols,pistol_array]
+// 5: Max number of backpacks OR [MAX number of backpacks,backpack_array]
 
-[_crate,16,[8,crate_tools_sniper],[3,crate_items_high_value],[4,crate_backpacks_large]] call dynamic_crate;
+[_crate,16,[8,crate_tools_sniper],[3,crate_items_high_value],[2,crate_pistols],[4,crate_backpacks_large]] call dynamic_crate;
 ```
 
 ## Parameters explained
