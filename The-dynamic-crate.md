@@ -49,11 +49,20 @@ Should always be a number or a number + item array e.g.
 
 [50,crate_items_buildables] // EXAMPLE 3: adds 25-50 randomly picked items from the pre-defined crate_items_buildables array
 ```
+### 4: NUMBER OR NUMBER + PISTOL ARRAY
+Should always be a number or a number + PISTOL array e.g.
+```C++
+5 // EXAMPLE 1: adds 2-4 randomly chosen pistols from crate_pistols_all
 
-### 4: NUMBER OR NUMBER + BACKPACK ARRAY
+[5,["M9_DZ","G17_FL_DZ","G17_SD_DZ"]] // EXAMPLE 2: adds 2-5 randomly chosen pistols picked from M9 Standard, G17, or G17 SD. 
+
+[2,crate_pistols] // EXAMPLE 3: adds 1-2 randomly picked pistols from the pre-defined crate_pistols array
+```
+
+### 5: NUMBER OR NUMBER + BACKPACK ARRAY
 Should always be a number or a number + backpack array e.g.
 ```C++
-4 // EXAMPLE 1: adds 2-4 randomly chosen backpacks from crate_backpacks_all
+5 // EXAMPLE 1: adds 2-4 randomly chosen backpacks from crate_backpacks_all
 
 [5,["DZ_LargeGunBag_EP1","DZ_GunBag_EP1","DZ_Backpack_EP1"]] // EXAMPLE 2: adds 2-5 randomly chosen backpacks picked from Large Gunbag, Gunbag and Coyote Backpack.
 
